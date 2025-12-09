@@ -1,0 +1,20 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Data files (keep real/raw data out of git)
+data/*.csv
+data/*.zip
+
+# Outputs
+recommendations.json
+
+*.iml
